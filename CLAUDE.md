@@ -17,3 +17,6 @@
 
 ## Known gaps
 - <Anything unfinished or unverified, so Claude does not guess.>
+
+## Humanize before anything leaves
+Before any text from this project is sent, posted, published or handed over as a finished deliverable, run it through the `humanizer` skill. Text that has not been humanized does not get sent or published. Leave code, data and quotes unchanged; this project's other writing rules still apply after humanizing.
