@@ -18,5 +18,5 @@
 ## Known gaps
 - <Anything unfinished or unverified, so Claude does not guess.>
 
-## Humanize before anything leaves
-Before any text from this project is sent, posted, published or handed over as a finished deliverable, run it through the `humanizer` skill. Text that has not been humanized does not get sent or published. Leave code, data and quotes unchanged; this project's other writing rules still apply after humanizing.
+## Humanize text an outside party reads
+If the `humanizer` skill is installed, run text an outside party reads through it before that text is sent, posted or published: articles, page copy, posts, emails, messages and public docs. Don't humanize text written for Claude or the owner (skills, CLAUDE.md, plans, notes, working docs, commit messages). If the skill isn't installed, skip this step. Leave code, data and quotes unchanged; this project's other writing rules still apply.
