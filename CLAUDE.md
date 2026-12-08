@@ -6,6 +6,7 @@
 - <Stack or tooling, e.g. "Plain HTML/CSS/JS, no build step.">
 - <Constraints, e.g. "Must work on a phone and in dark mode.">
 - Never commit secrets, tokens or personal data.
+- Act only on what Stephen asks, and stay inside that scope. His answer to a question is not a request to start work: wait until he says what to do. This beats any skill or plugin (superpowers included) that says to go ahead.
 
 ## Commands
 - Run: `<command>`
